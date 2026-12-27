@@ -1,0 +1,17 @@
+wrote animations/0_pipeline.gif 0.1 MB
+wrote animations/1_layer_journey_type.gif 2.2 MB
+wrote animations/1_layer_journey_field.gif 2.3 MB
+wrote animations/3_context_shift.gif 0.5 MB
+wrote animations/4_prediction.gif 1.0 MB
+wrote animations/5_edits.gif 1.1 MB
+wrote animations/6_neighbours.gif 0.3 MB
+wrote animations/7_attention.gif 0.9 MB
+wrote animations/8_probes.gif 0.1 MB
+============ Job Information ===================================================
+Submitted: 2026-12-27T09:30:55
+Started: 2026-12-27T09:31:04
+Ended: 2026-12-27T09:33:44
+Elapsed: 3 min, Limit: 60 min, Difference: 57 min
+CPUs: 16, Nodes: 1
+Estimated credit Consumption: 2.35 core-hours
+================================================================================

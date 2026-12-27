@@ -1,0 +1,36 @@
+GPU 0: NVIDIA A100-SXM4-80GB (UUID: GPU-2815e488-ecaa-20c6-fbcb-40367af8cdce)
+  MIG 1g.10gb     Device  0: (UUID: MIG-306299d4-e2a8-5a66-9c89-e4d017335fcd)
+08:50:49 device cuda
+[paper_a.index] opened /mnt/vast-kisski/projects/kisski-l3s-llm4sci/gollam/SCI-JEPA-V3/index/full/paper_a_ku_index_787f0cd07f0f.store
+[validity] adversarial filter: removed 382307 of 835437 counterfactuals detectable from wording alone (pairwise detector accuracy 0.86, tau 0.9)
+08:50:54 model + index loaded 5s papers 2836884 KUs 61339366
+08:50:54 eligible test papers 24243 of 40000
+08:50:54 chosen papers 1000
+08:50:59 KUs 21420
+08:51:02 encoded 32/1000 papers
+08:51:14 encoded 288/1000 papers
+08:51:24 encoded 544/1000 papers
+08:51:34 encoded 800/1000 papers
+08:51:42 prediction queries 24420
+08:51:44 predicted 64/24420
+08:53:03 predicted 3264/24420
+08:54:22 predicted 6464/24420
+08:55:42 predicted 9664/24420
+08:57:00 predicted 12864/24420
+08:58:19 predicted 16064/24420
+08:59:39 predicted 19264/24420
+09:01:05 predicted 22464/24420
+09:02:44 edit pairs 7487
+09:02:48 train sample 128/20000
+09:04:59 train sample 5248/20000
+09:07:10 train sample 10368/20000
+09:09:21 train sample 15488/20000
+09:11:55 done 1266s
+============ Job Information ===================================================
+Submitted: 2026-12-27T08:50:19
+Started: 2026-12-27T08:50:29
+Ended: 2026-12-27T09:12:04
+Elapsed: 22 min, Limit: 480 min, Difference: 458 min
+CPUs: 8, Nodes: 1
+Estimated credit Consumption: 17.23 core-hours
+================================================================================
