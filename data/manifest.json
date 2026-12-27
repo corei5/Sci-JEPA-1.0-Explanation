@@ -1,0 +1,182 @@
+{
+ "model": "/mnt/vast-kisski/projects/kisski-l3s-llm4sci/gollam/SCI-JEPA-V3/full/full_study-022acb1434/model/full_study/reference_seed2",
+ "weights": "best",
+ "seed": 0,
+ "device": "cuda",
+ "n_papers": 1000,
+ "n_kus": 21420,
+ "n_sentences": 81474,
+ "n_predictions": 24420,
+ "n_edit_pairs": 7487,
+ "n_train_sample": 20000,
+ "layer_names": [
+  "input_projection",
+  "block_1",
+  "block_2",
+  "block_3",
+  "block_4",
+  "block_5",
+  "block_6",
+  "block_7",
+  "block_8",
+  "final_norm"
+ ],
+ "relation_names": [
+  "none",
+  "same_paper",
+  "member_of_hub",
+  "motivates",
+  "addressed_by",
+  "implemented_by",
+  "produces",
+  "grounds",
+  "supported_by",
+  "challenged_by",
+  "implies",
+  "interpreted_by",
+  "limited_by",
+  "shown_in",
+  "stress_tested_by",
+  "released_as",
+  "governed_by",
+  "proxy",
+  "cites",
+  "same_field",
+  "same_subfield",
+  "do",
+  "sent_of",
+  "same_ku",
+  "next",
+  "share",
+  "lit"
+ ],
+ "attention_buckets": "axis3: 0=own paper, 1=context papers; axis4: relation id (relation_names), last index = the token itself (axis3=0)",
+ "ku_types": [
+  "context",
+  "question",
+  "method",
+  "procedure",
+  "result",
+  "interpretation",
+  "limitation",
+  "claim",
+  "evidence",
+  "implication",
+  "figures",
+  "robustness",
+  "data_code",
+  "ethics",
+  "paper",
+  "context_text",
+  "do_swap",
+  "do_flip",
+  "do_edit",
+  "sentence"
+ ],
+ "edit_kinds": [
+  "direction",
+  "negation",
+  "number",
+  "substitution"
+ ],
+ "config": {
+  "d_model": 512,
+  "enc_layers": 8,
+  "pred_layers": 6,
+  "n_heads": 8,
+  "feat_dim": 768,
+  "n_subgraphs": 8,
+  "max_comp_per_paper": 24,
+  "embed_model": "Alibaba-NLP/gte-modernbert-base",
+  "encoder": "rgat"
+ },
+ "seconds": 1263.2,
+ "shapes": {
+  "text_gte.npy": [
+   21420,
+   768
+  ],
+  "layers_in_context.npy": [
+   21420,
+   10,
+   512
+  ],
+  "layers_alone.npy": [
+   21420,
+   10,
+   512
+  ],
+  "hub_layers_in_context.npy": [
+   1000,
+   10,
+   512
+  ],
+  "target_alone.npy": [
+   21420,
+   512
+  ],
+  "sentence_final_in_context.npy": [
+   81474,
+   512
+  ],
+  "attention_in_context.npy": [
+   21420,
+   8,
+   8,
+   2,
+   28
+  ],
+  "predictions.npy": [
+   24420,
+   512
+  ],
+  "edits.npy": [
+   7487,
+   2,
+   512
+  ],
+  "paper_gte_mean.npy": [
+   1000,
+   768
+  ],
+  "paper_target_mean.npy": [
+   1000,
+   512
+  ],
+  "paper_context_mean.npy": [
+   1000,
+   512
+  ],
+  "train_sample_gte.npy": [
+   20000,
+   768
+  ],
+  "train_sample_final.npy": [
+   20000,
+   512
+  ]
+ },
+ "sha256": {
+  "attention_in_context.npy": "679637221a6185dc116673b3710273e3732d1ac0044fe2a1ac5764e3f944cfc7",
+  "edits.npy": "8bc26988279989cf16974737c32b0ff55cc04dd859aa0a505638eb59eea355f9",
+  "edits.parquet": "8eaf9e6ce6a763547ce860f9b69a450dcad16e4bcc31a1be6f8e0fa9c946fe83",
+  "hub_layers_in_context.npy": "0263f9e7e2d9b6daa72967a8dac6d7b898ebc5feb4778291fe065c0a53a31f15",
+  "knn.parquet": "75446a4992b203100245f694f4784cc08d456abc04012695f68e16b3ef8c8b2c",
+  "kus.parquet": "c1ffd3280550436d0c08ba78fc3d27369af7b6a3133323935448b1f5ca690cb6",
+  "layers_alone.npy": "cda9f2c5a37db47cc1fc30a7fab25431d8370d754e3fe5ebb95a3325c5c0f84b",
+  "layers_in_context.npy": "084c142a54e00dff38386dca1a36d3614609215f46f5c94fc4a7cb4f43051a0b",
+  "paper_context_mean.npy": "de9eea7a68b88c786908c0ff1b6e3864d4986250eb73438ccce3d1c525a60214",
+  "paper_gte_mean.npy": "74bef07866a974745cfb22b06d5575ac449cf7ba96cd71c2ac04e8a615feaf70",
+  "paper_target_mean.npy": "619f5e0bd2e017924ee98b98196788c4981019e253d513e5eea68952ad8fc7c8",
+  "papers.parquet": "622ab89ad6b4e33bdb982c6068dfe67c2eea15c2d113b58e8270d0d61e3b1264",
+  "predictions.npy": "3675cc331f704b78179681b5cae3b96828194a649204d446eea7c949c590d64b",
+  "predictions.parquet": "03e416c724ad353d9a054e2b90f8a8d4c148bd7ac277ef60a58df94f38c4cf9d",
+  "sentence_final_in_context.npy": "3e9ec97f20c88d422433ddf663a203aaae57065875464beb910038a9bae4d34c",
+  "sentences.parquet": "8b2393ab84519e437d6764583c980bfc7b88d083ec030d70bb20995b4a63910a",
+  "target_alone.npy": "df1c1ecef26679639e14a72db6f894059e5a21616e479260bea03a9c31e12347",
+  "text_gte.npy": "c4ba09d09b6803f8e83d5c3a2da0c8fd4331f267f4408743185db092243f3c5c",
+  "train_sample.parquet": "719d4e8052ed85079816e2082bf50633ca9b94b03b52f34af4d6368c9c77ffda",
+  "train_sample_final.npy": "acb542669dc505945c8481303af4c2c226f757fc0ac73d4c294b57d110df1a6a",
+  "train_sample_gte.npy": "0452d7488480c2da755e24e3d6d92812536d0fb2dc5bf8bc3c2469d4160d06e9"
+ }
+}
